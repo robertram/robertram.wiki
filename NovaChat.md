@@ -1,6 +1,6 @@
 Welcome to the NovaChat Project wiki!
 
-NovaChat is a private project hosted right now on: https://dev.onchats.com/ (not production) but they could host something else there.
+NovaChat is a private project hosted right now on: [dev.onchats.com](https://dev.onchats.com/)  (not production) but they could host something else there.
 Thats why Im creating a separate wiki to explain the project a little bit and show a video of how it looks. 
 
 Pages: 
@@ -22,4 +22,4 @@ This page shows a Card where you have Pricing information. Also it has a toggle 
 
 Blog
 This one starts with a Call to Action to Subscribe to the Blog. 
-We worked this Blog with https://strapi.io/
+We worked this Blog with [strapi.io](https://strapi.io/)
