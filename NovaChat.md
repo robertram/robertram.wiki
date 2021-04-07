@@ -5,6 +5,9 @@ Thats why Im creating a separate wiki to explain the project a little bit and sh
 
 This project is made with [NextJS](https://nextjs.org/) which is a Framework for ReactJS.  
 
+## Video
+[Video Link to Google Drive](https://drive.google.com/file/d/1PkozYAKOAjBOL8w6eGUkRwgZ4aVLrCjP/view?usp=sharing)
+
 ## Pages: 
 
 ### Home
