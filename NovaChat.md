@@ -1,6 +1,6 @@
 # Welcome to the NovaChat Project wiki!
 
-NovaChat is a private project hosted right now on: [dev.onchats.com](https://dev.onchats.com/){:target="_blank" rel="noopener"} (not production) but they could host something else there.
+NovaChat is a private project hosted right now on: [dev.onchats.com](https://dev.onchats.com/) (not production) but they could host something else there.
 Thats why Im creating a separate wiki to explain the project a little bit and show a video of how it looks. 
 
 This project is made with [NextJS](https://nextjs.org/) which is a Framework for ReactJS.  
@@ -28,5 +28,5 @@ We worked this Blog with [strapi.io](https://strapi.io/) and PostgreSQL. Which m
 The NextJS project pulled the Posts from the Strapi CMS and showed them in the Blog Page. 
 
 ### Blog Details
-This page pulls the individual post with a slug and turned the post content with React Markdown library to HTML. 
+This page pulls the individual post with a slug and turned the post content with [React Markdown](https://github.com/remarkjs/react-markdown) library to HTML. 
 
