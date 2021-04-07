@@ -2,7 +2,7 @@ Welcome to the NovaChat Project wiki!
 
 NovaChat is a private project hosted right now on: [dev.onchats.com](https://dev.onchats.com/){:target="_blank" rel="noopener"} (not production) but they could host something else there.
 Thats why Im creating a separate wiki to explain the project a little bit and show a video of how it looks. 
-
+[dev.onchats.com](https://dev.onchats.com/){:target="_blank" rel="noopener"}
 Pages: 
 
 Home
